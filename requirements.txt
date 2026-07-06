@@ -1,0 +1,17 @@
+Django==4.2.30
+
+# REST Framework & JWT
+djangorestframework==3.15.2
+djangorestframework-simplejwt==5.3.1
+
+# API Documentation
+drf-spectacular==0.27.2
+
+# CORS
+django-cors-headers==4.4.0
+
+# MySQL Database
+pymsql
+
+# Image Handling
+Pillow==10.4.0
