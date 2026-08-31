@@ -15,10 +15,10 @@ from .serializers import (
 )
 
 
-# ==============================================
+# ======================================================
 # 🚀 AUTHENTICATION VIEWS
 # Handles user registration, login, and profile access
-# ==============================================
+# ====================================================
 
 @api_view(['POST'])                # Only allow POST requests
 @permission_classes([permissions.AllowAny])  # Anyone can access this (no login needed)
